@@ -27,6 +27,16 @@ The detailed Critique: Robustness of the CSI to Uncertainty in the Uracil-to-Thy
 <br>
 <br>
 
+<br>
+<br>
+
+📂 **Complete Analysis: Nucleotide-level quantity**
+
+The detailed reports and raw data for Complete Analysis:  Nucleotide-level quantity can be found in the 📄 [Nucleotide-level quantity](nucleotide_level_quantity.md)
+
+<br>
+<br>
+
 ## Architecture & Compatibility
 
 *   **Engine (Unchanged):** `VSSUFEngine` (v6.5.1, Section 6). Handles all thermodynamic and kinetic calculations: Arrhenius hydrolysis (polymer, clay, lipid channels), free-monomer hydrolysis and deamination, two-state UV lesion model, CSI decomposition.
